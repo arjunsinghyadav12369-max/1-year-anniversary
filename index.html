@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .heart-float {
+      position: fixed;
+      bottom: -10px;
+      font-size: 2rem;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 0.8; }
+      100% { transform: translateY(-120vh); opacity: 0; }
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      margin-top: 40px;
+      text-shadow: 0 4px 18px rgba(0,0,0,0.3);
+    }
+
+    .names {
+      font-size: 1.4rem;
+      margin-top: -10px;
+      opacity: 0.9;
+    }
+
+    .section {
+      margin: 40px auto;
+      max-width: 750px;
+      background: rgba(255,255,255,0.15);
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    .photos img {
+      width: 90%;
+      max-width: 300px;
+      border-radius: 20px;
+      margin: 10px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    .btn {
+      background: #fff;
+      color: #ff4d79;
+      padding: 12px 25px;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+      font-size: 1.1rem;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.08);
+      background: #ffe6ef;
+    }
+
+    #surpriseMsg {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.2rem;
+      background: rgba(255,255,255,0.2);
+      padding: 20px;
+      border-radius: 20px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background music on loop -->
+  <audio src="I-Wanna-Be-Yours-Arctic-Monkeys.mp3" autoplay loop controls>
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Floating hearts -->
+  <script>
+    function spawnHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart-float";
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = 5 + Math.random() * 4 + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 9000);
+    }
+    setInterval(spawnHeart, 600);
+  </script>
+
+  <h1>Happy 1 Year Anniversary ❤️</h1>
+  <div class="names">Junjun ❤️ His Love</div>
+
+  <div class="section">
+    <p>
+      One year ago you walked into my life and somehow turned every ordinary day into my favorite memory.
+      You are my safest place, my loudest laugh, my softest comfort and the prettiest part of every moment.
+      I don’t know what I did to deserve you, but I promise to keep choosing you, loving you and standing by you in every version of our future.
+    </p>
+  </div>
+
+  <!-- Photos Section -->
+  <div class="section photos">
+    <h2>Our Memories 📸</h2>
+    <p>Some of our favourite moments together.</p>
+
+    <img src="img1.jpg" alt="Memory 1" loading="lazy" />
+    <img src="img2.jpg" alt="Memory 2" loading="lazy" />
+    <img src="img3.jpg" alt="Memory 3" loading="lazy" />
+    <img src="img4.jpg" alt="Memory 4" loading="lazy" />
+    <img src="img5.jpg" alt="Memory 5" loading="lazy" />
+    <img src="img6.jpg" alt="Memory 6" loading="lazy" />
+    <img src="img7.jpg" alt="Memory 7" loading="lazy" />
+    <img src="img8.jpg" alt="Memory 8" loading="lazy" />
+    <img src="img9.jpg" alt="Memory 9" loading="lazy" />
+    <img src="img10.jpg" alt="Memory 10" loading="lazy" />
+  </div>
+
+  <!-- Surprise Button -->
+  <div class="section">
+    <h2>Special Message 💌</h2>
+    <button class="btn" onclick="showSurprise()">Click for Surprise</button>
+    <div id="surpriseMsg">
+      One year ago I didn’t just find a partner, I found my safest place and my favourite human in the whole world. In such a short time you’ve become my first thought in the morning, my last thought at night, and the reason even the smallest moments feel special. Thank you for every laugh, every hug, every “call me when you reach” and every little way you choose me again and again. I’m also sorry for the times I’ve been insecure and overthought things, and I promise I’ll keep trying to grow, communicate better, and love you in the healthiest way I can, because you and this relationship mean everything to me.
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById("surpriseMsg").style.display = "block";
+    }
+  </script>
+
+  <footer style="margin: 40px 0; opacity: 0.8;">Made with ❤️ by Junjun</footer>
+</body>
+</html>
